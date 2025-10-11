@@ -1,4 +1,5 @@
-{% comment %} <!DOCTYPE html>
+{% comment %} {% load static %}
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -10,6 +11,7 @@
       integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
       crossorigin="anonymous"
     />
+    <link href="{% static 'css/style.css' %}" rel="stylesheet" />
     {% block style %}{% endblock %} {% block script %}{% endblock %}
   </head>
   <body>

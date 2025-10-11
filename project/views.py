@@ -21,13 +21,12 @@ def predictor(request):
         Gender_ = request.POST['Gender_']
         education_ = request.POST['education_']
         prevalentStroke_ = request.POST['prevalentStroke_']
-       
+
         y_pred = model.predict([[age,currentSmoker,cigsPerDay,BPMeds,prevalentHyp,diabetes,totChol,sysBP,diaBP,BMI,heartRate,glucose,Gender_,education_,prevalentStroke_]]), 
         return render(request, 'result.html', {'result':y_pred})
     return render(request, 'form.html')
 
 
-    
 
 # def index(request):
 #     return render(request, 'index.html')
